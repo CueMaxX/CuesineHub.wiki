@@ -1,5 +1,3 @@
-# Server setup
-
 ## Prerequisites
 * Debian 12 with internet connection.
 * Logged in with root access
